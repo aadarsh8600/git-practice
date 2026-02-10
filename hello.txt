@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 line from MASTER branch
+=======
+line from FEATURE branch
+>>>>>>> feature
+Login feature
+login feature implemented
