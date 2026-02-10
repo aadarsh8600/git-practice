@@ -1,2 +1,1 @@
-hello git
-Learning git step by step
+line from MASTER branch
